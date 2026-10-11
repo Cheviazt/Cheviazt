@@ -27,7 +27,7 @@ Im 19y.o. Im very passionate about competitive programming. Working as an softwa
 - Discord: gaffaaq
 - Email: gaffa@volteramc.net
 - Codeforces: [cheviazt](https://codeforces.com/profile/cheviazt)
-- Linkedin: [www.linkedin.com/in/gaffa-fadhlanul-rozaq/](https://www.linkedin.com/in/gaffa-fadhlanul-rozaq/)
+- Linkedin: [www.linkedin.com/in/gaffaaq/](https://www.linkedin.com/in/gaffaaq/)
 
 ### Donate
 - [PayPal](https://paypal.me/gaffadev)
