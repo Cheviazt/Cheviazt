@@ -4,7 +4,7 @@
 
 Im Gaffa, Computer Science Student.
 
-Im 19y.o. Im very passionate about competitive programming. Working as an software developer, infrastructure engineer, and doing a lot of system design work as well. I have been seriously learning and gaining experience in software engineering since 2022.
+Im 19y.o. Im very passionate about competitive programming. Working as an software developer, infrastructure engineer, and doing a lot of system design work as well. I have been seriously learning and gaining experience in software engineering since 2019.
 
 ### Languages, Frameworks, and Tools
 
